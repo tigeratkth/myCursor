@@ -1,0 +1,25 @@
+# Secrets — never commit real MCP credentials
+mcp/mcp.json
+mcp/*.local.json
+
+# Work-specific content — never push to this repo (kept locally only)
+plans/
+
+# Machine-local Cursor state (not portable)
+ai-tracking/
+extensions/
+plugins/cache/
+plugins/local/
+argv.json
+blocklist
+ide_state.json
+unified_repo_list.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local overrides
+*.local

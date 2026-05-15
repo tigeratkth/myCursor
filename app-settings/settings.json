@@ -1,0 +1,9 @@
+{
+    "cursor.general.disableHttp2": true,
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "cursor.chat.allowList": [
+        "git *"
+    ],
+    "files.autoSave": "afterDelay",
+    "window.autoDetectColorScheme": false
+}
